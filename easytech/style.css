@@ -2,7 +2,7 @@
 Theme Name: 	   EasyTech
 Text Domain: 	   easytech
 Template: 			softme
-Version:            1.1.41
+Version:            1.1.42
 Tested up to:       7.2
 Requires at least:  4.7
 Requires PHP:       5.6
@@ -1837,5 +1837,9 @@ table.wc-block-cart-items .wc-block-cart-items__header th {
 }
 
 .wp-block-tab-panels.has-background {
+    padding: 1rem;
+}
+
+.wp-block-comments .wp-block-column.has-background {
     padding: 1rem;
 }
